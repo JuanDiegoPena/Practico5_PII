@@ -83,5 +83,7 @@ public class Main {
         System.out.println();
 
         System.out.println("Tamaño: " + hMin.obtenerTamanio());
+
+        System.out.println("Test de commit");
     }
 }
